@@ -40,4 +40,4 @@ Notiz Me is not directed at children and does not knowingly collect data from ch
 If this policy changes, the "Last updated" date above will be revised, and material changes will be noted in the app's release notes.  
   
 ## Contact  
-Questions about this privacy policy or the app's data practices can be sent to: **[YOUR CONTACT EMAIL]**  
+Questions about this privacy policy or the app's data practices can be sent to: prakashforapple@gmail.com 
